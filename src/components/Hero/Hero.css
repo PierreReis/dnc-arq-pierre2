@@ -1,7 +1,7 @@
 .hero {
   background-position: center;
   background-size: cover;
-  background-image: url(hero.jpg);
+  background-image: url(/hero.jpg);
   height: 44.25rem;
   border-radius: 4.375rem;
   padding: 3.125rem;
