@@ -1,0 +1,23 @@
+.text-section {
+  column-gap: 6.25rem;
+  margin: 10rem auto;
+}
+
+.text-section-text {
+  flex: 1;
+
+  h2 {
+    font-size: 3.125rem;
+    font-weight: 400;
+  }
+
+  p {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .text-section {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Jost", sans-serif;
+  background: #FFFFFF;
+  color: #292F36;
+  font-weight: 400;
+  min-height: 100vh;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* MAIN COLOR */
+.primary-background {
+  background: #0C70F2;
+}
+.primary-color {
+  color: #0C70F2;
+}
+
+.secondary-background {
+  background: #1D1D1D;
+}
+.secondary-color {
+  color: #1D1D1D;
+}
+
+.tertiary-background {
+  background: #F6F6F6;
+}
+.tertiary-color {
+  color: #F6F6F6;
+}
+
+.gray-1-color {
+  color: #4D5053;
+}
+
+/* FORM */
+.form-input {
+  font-family: "Jost", sans-serif;
+  outline: none;
+  border: none;
+  color: #292F36;
+  width: 100%;
+  font-size: 1.375rem;
+  padding-bottom: 1rem;
+  border-bottom: .1rem solid #292F36;
+
+  &::placeholder {
+    color: #292F36;
+  }
+}
+
+/* TYPHOGRAPHY */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "DM Serif Display", serif;
+  font-size: inherit;
+  letter-spacing: 2.5px;
+  padding: 0;
+  margin: 0;
+}
+
+p {
+  line-height: 150%;
+}
+
+.txt-center {
+  text-align: center;
+}
+
+/* GRID */
+.container {
+  box-sizing: border-box;
+  position: relative;
+  width: 100%;
+  max-width: 71.25rem;
+  padding: 0 1.875rem;
+  margin: 0 auto;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.fd-column {
+  flex-direction: column;
+}
+
+.al-center {
+  align-items: center;
+}
+
+.al-end {
+  align-items: flex-end;
+}
+
+.jc-center {
+  justify-content: center;
+}
+
+.jc-space-between {
+  justify-content: space-between;
+}
+
+.jc-end {
+  justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 90%;
+  }
+  .mobile-fd-column {
+    flex-direction: column;
+  }
+}

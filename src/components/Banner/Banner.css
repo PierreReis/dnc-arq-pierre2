@@ -1,0 +1,16 @@
+.banner {
+    background-position: center;
+    background-size: cover;
+    background-color: #CCCCCC;
+    height: 22.25rem;
+    width: 100%;
+}
+
+.title-panel {
+    background: #FFFFFF;
+    font-size: 3.125rem;
+    height: 9.375rem;
+    max-width: 31.25rem;
+    border-radius: 2rem 2rem 0 0;
+    margin: 0 auto;
+}

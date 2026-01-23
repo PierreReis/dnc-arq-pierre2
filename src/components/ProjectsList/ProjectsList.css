@@ -1,0 +1,57 @@
+.projects-section {
+  text-align: center;
+  margin: 9.375rem 0;
+}
+
+.projects-hero {
+  max-width: 48.125rem;
+  margin: 0 auto 6.25rem auto;
+
+  h2 {
+    font-size: 3.125rem;
+    font-weight: 400;
+  }
+  
+  p {
+    font-size: 1.375rem;
+    margin: .625rem 0 0 0;
+  }
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3.125rem 1.375rem;
+}
+
+.project-card {
+  .thumb {
+    background-position: center;
+    background-size: cover;
+    background-color: #D6D6D6;
+    height: 26.875rem;
+    width: 100%;
+    border-radius: 2.312rem;
+  }
+
+  h3 {
+    font-size: 1.3rem;
+    margin-top: 1.25rem;
+  }
+
+  p {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 568px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
